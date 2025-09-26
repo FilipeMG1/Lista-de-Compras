@@ -1,0 +1,17 @@
+header {
+  display: none;
+}
+
+@media (width >= 80em) {
+  header {
+    display: flex;
+
+    & img {
+      margin-inline: auto;
+      margin-top: 25px;
+
+      height: 2.5rem;
+    }
+  }
+
+}
