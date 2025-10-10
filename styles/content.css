@@ -19,7 +19,7 @@ main {
       }
     }
 
-    & .list {
+    & .list-container {
       display: grid;
       gap: 1rem;
 
@@ -32,6 +32,11 @@ main {
 
         border: 2px solid var(--border-primary);
         color: var(--content-tertiary);
+
+      }
+      
+      & input::placeholder {
+        color: var(--content-tertiary);
       }
 
       & input:hover {
@@ -42,7 +47,11 @@ main {
         border: 2px solid var(--color-brand);
       }
 
-      & button {
+      & input:focus::placeholder {
+        color: var(--content-primary);
+      }
+
+      & .add-item {
         width: 20.37rem;
         height: 2.75rem;
 
@@ -53,9 +62,28 @@ main {
         color: var(--background-primary);
       }
 
-      & button:hover {
+      & .add-item:hover {
         background-color: var(--color-brand-hover);
         border: 2px solid var(--color-brand-hover);
+      }
+    }
+
+    & .item-container {
+      margin-block: 2.5rem 2.25rem;
+      /* display: grid; */
+
+      /* border: solid red 2px; */
+
+      & .shopping-list {
+        display: flex;
+        flex-direction: column;
+        gap: .75rem;
+
+        & li {
+          display: flex;
+          background-color: var(--background-secondary);
+
+        }
       }
     }
   }
@@ -78,14 +106,14 @@ main {
     & .container {
       width: 39.18rem;
 
-      & .title {
+      /* & .title {
 
         & strong {
 
         }
-      }
+      } */
 
-      & .list {
+      & .list-container {
         display: flex;
         
         & input {
@@ -93,7 +121,7 @@ main {
           height: 2.75rem;
         }
 
-        & button {
+        & .add-item {
           width: 10rem;
           height: 2.75rem;
         }
