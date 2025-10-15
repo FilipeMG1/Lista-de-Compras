@@ -70,9 +70,6 @@ main {
 
     & .item-container {
       margin-block: 2.5rem 2.25rem;
-      /* display: grid; */
-
-      /* border: solid red 2px; */
 
       & .shopping-list {
         display: flex;
@@ -81,8 +78,54 @@ main {
 
         & li {
           display: flex;
+          align-items: center;
+          
+          width: 20.43rem;
+          height: 3.56rem;
+          border-radius: .75rem;
+          padding: .75rem;
           background-color: var(--background-secondary);
 
+          & .box {
+            display: inline-block;
+            width: 1rem;
+            height: 1rem;
+            cursor: pointer;
+            
+            & input {
+              appearance: none;
+              -webkit-appearance: none;
+              background-image: url(../img/check-box.png);
+              background-size: cover;
+              width: 1rem;
+              height: 1rem;
+            }
+
+            & input:hover {
+              background-image: url(../img/check-box-hover.png);
+            }
+
+            & input:checked {
+              background-image: url(../img/check-box-selected.png);
+            }
+          }
+
+          & span {
+            margin-left: .75rem;
+            color: var(--content-secondary);
+          }
+
+          & .delete-btn {
+            margin-left: auto;
+            border: none;
+            background-color: var(--background-secondary);
+            cursor: pointer;
+
+            & img {
+              width: 1rem;
+              height: 1rem;
+            }
+          }
         }
       }
     }
@@ -95,7 +138,7 @@ main {
 
     & img {
       margin-inline: auto;
-      margin-top: 25px;
+      margin-top: 1.56rem;
 
       height: 2.5rem;
     }
@@ -124,6 +167,15 @@ main {
         & .add-item {
           width: 10rem;
           height: 2.75rem;
+        }
+      }
+
+      & .item-container {
+        & .shopping-list {
+          & li {
+            width: 39.18rem;
+            height: 3.06rem;
+          }
         }
       }
     }
