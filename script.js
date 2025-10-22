@@ -2,6 +2,7 @@
 const input = document.querySelector('.list-container input');
 const list = document.querySelector('.item-container ul');
 const buttonToAdd = document.querySelector('.add-item');
+const alert = document.getElementById('alert');
 
 // Escuta o clique do botão
 buttonToAdd.addEventListener('click', () => {
@@ -36,4 +37,16 @@ function addItem(text) {
 
   // adiciona o li na lista
   list.appendChild(li);
+
+  // Função que deixa o alerta visivél
+  li.querySelector('.delete-btn').addEventListener('click', () => {
+    alert.classList.remove('alert-off');
+    alert.classList.add('alert-on');
+  });
+
+  // Função que deixa o alerta invisivel
+  alert.querySelector('.alert-remove-btn').addEventListener('click', () => {
+    alert.classList.remove('alert-on');
+    alert.classList.add('alert-off');
+  });
 }

@@ -108,7 +108,14 @@ main {
             & input:checked {
               background-image: url(../img/check-box-selected.png);
             }
+
+            /* tentativa de por um corte no que já foi marcado */
+            /* & input:checked ~ span {
+              text-decoration: line-through;
+            } */
+
           }
+
 
           & span {
             margin-left: .75rem;
@@ -127,6 +134,41 @@ main {
             }
           }
         }
+      }
+
+      & .alert-off {
+        display: none;
+      }
+
+      & .alert-on {
+        /* display: flex; */
+        display: flex;
+        margin-top: 2.25rem;
+        align-items: center;
+
+        padding: .75rem;
+        border-radius: .75rem;
+
+        background-color: var(--color-danger);
+        color: var(--always-white);
+
+        & img {
+          margin-inline: .5rem;
+          width: 1.25rem;
+          height: 1.25rem;
+        }
+
+        & .alert-remove-btn {
+            margin-left: auto;
+            border: none;
+            background-color: inherit;
+            cursor: pointer;
+
+            & img {
+              width: 1.25rem;
+              height: 1.25rem;
+            }
+          }
       }
     }
   }
